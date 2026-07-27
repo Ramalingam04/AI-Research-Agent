@@ -19,5 +19,5 @@ A full-stack backend API that allows users to upload technical PDF documents, au
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repository-url>
-   cd AI-Research-Assistant
+   git clone (https://github.com/Ramalingam04/AI-Research-Agent.git)
+   cd AI-Research-Agent
